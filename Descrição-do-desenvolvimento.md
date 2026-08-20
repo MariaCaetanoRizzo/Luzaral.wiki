@@ -1,8 +1,5 @@
 # Descrição do desenvolvimento do teste dos diversos tipos de luz
 Começamos a planeja-lo durante as aulas de Lógica de Programação, criando inicialmente o local para colocarmos as luzes e programando a movimentação do nosso personagem para que possamos ver em diversos ambientes, para que pudéssemos andar pelo cenário observando como a luz reage ao ambiente, e só após isso, começamos a implementação das luzes, alterando suas cores, intensidade e sua posição no ambiente.
-# Descrição do código de movimentação
- 
-
 
 # Configuração 1
 <img width="1101" height="609" alt="PADRÃO LUZ 1 PRINT 1" src="https://github.com/user-attachments/assets/594511fa-873c-4850-977e-483a029a8adf" />
