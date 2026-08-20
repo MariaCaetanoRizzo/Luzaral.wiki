@@ -7,12 +7,14 @@ A configuração 1, usa muito da iluminação padrão da Unity, como a Direction
  
 <img width="1102" height="609" alt="PADRÃO LUZ 1 PRINT 2" src="https://github.com/user-attachments/assets/ef71f7d1-9ac9-4788-9ea6-d9e7cc7bd005" />
 Uma Point Light foi colocada em cima do Andarilho, com intensidade 10 e cor amarelada afeta o cenário de maneira sutil em cenários mais iluminados. Uma Spot Light foi colocada sob uma bola flutuante, trazendo um efeito legal, com uma intensidade 200 num ângulo de rotação X em -184, Y em 0 e Z em 30.
+
 # Configuração 2
 <img width="1101" height="612" alt="PADRÃO LUZ 2 PRINT 1" src="https://github.com/user-attachments/assets/13c1e415-a94d-41ae-b4de-3c96abf699ce" />
 A configuração 2 usa uma Directional Light na cor laranja, dando uma impressão de pôr do Sol com uma intensidade 275, em um ângulo de X em 100, Y em -75, simulando um pôr do Sol e Z em 0.
 <img width="1100" height="613" alt="PADRÃO LUZ 2 PRINT 2" src="https://github.com/user-attachments/assets/94472e5f-13ed-4e9d-a9ae-6796d6292b24" />
 Uma Spot Light foi colocada sob uma bola flutuante, trazendo um efeito legal, com uma intensidade 200 num ângulo de rotação X em -184, Y em 0 e Z em 30,
 e Directional Light na cor laranja, dando uma impressão de pôr do Sol, X em 50, Y em -30, simulando um pôr do Sol e Z em 0.
+
 # Configuração 3
 <img width="1101" height="611" alt="PADRÃO LUZ 3 PRINT 1" src="https://github.com/user-attachments/assets/7daf92a7-3018-40cf-a510-22e6704df53c" />
 Na configuração 3 usamos uma Directional Light na cor azul, dando uma sensação noturna para a cena com uma intensidade de 305, e ângulos de rotação com X em 100, Y em -75, e z em 0. E uma Spot Light sobre alguns pilares presentes na sala da cena, na cor vermelha com intensidade 187, e ângulos de rotação com X em 90, Y em -30 e Z em 48, para que se misture com a luz azul e resulte num roxo.
