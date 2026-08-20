@@ -20,6 +20,6 @@ e Directional Light na cor laranja, dando uma impressão de pôr do Sol, X em 50
 <img width="1101" height="611" alt="PADRÃO LUZ 3 PRINT 1" src="https://github.com/user-attachments/assets/7daf92a7-3018-40cf-a510-22e6704df53c" />
 Na configuração 3 usamos uma Directional Light na cor azul, dando uma sensação noturna para a cena com uma intensidade de 305, e ângulos de rotação com X em 100, Y em -75, e z em 0. E uma Spot Light sobre alguns pilares presentes na sala da cena, na cor vermelha com intensidade 187, e ângulos de rotação com X em 90, Y em -30 e Z em 48, para que se misture com a luz azul e resulte num roxo.
 <img width="1098" height="615" alt="PADRÃO LUZ 3 PRINT 2" src="https://github.com/user-attachments/assets/efc86bcf-0369-4a30-a22b-656502091a53" />
-Nessa sala, a Directional Light novamente é usada na cor azul com intensidade 273, e ângulos de rotação com X em 50, Y em -30 e Z em 0, mas apenas para contrastar com a Point Light presentye tantop no chão quanto no teto da cena, trazendo um ar de iluminação caseira, que ilumina tanto um pouco da sala, quanto os dois pilares presentes nela
+Nessa sala, a Directional Light novamente é usada na cor azul com intensidade 273, e ângulos de rotação com X em 50, Y em -30 e Z em 0, mas apenas para contrastar com a Point Light presente tanto no chão quanto no teto da cena, trazendo um ar de iluminação caseira, que ilumina tanto um pouco da sala, quanto os dois pilares presentes nela.
 
 
